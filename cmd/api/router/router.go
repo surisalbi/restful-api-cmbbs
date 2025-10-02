@@ -10,6 +10,7 @@ func SetupRouter(r *gin.Engine){
 	// ------------------------------------
 	// --- A. Endpoint Publik (Auth) ---
 	// ------------------------------------
+	r.POST("/api/v1/auth/login", handlers.LoginAll)
 	r.POST("/api/v1/auth/login/teacher", handlers.LoginTeacher)
 	r.POST("/api/v1/auth/login/student", handlers.LoginStudent) 
 
